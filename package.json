@@ -1,0 +1,15 @@
+{
+  "name": "penguin-mania",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Penguin Mania Android APK wrapper using Capacitor",
+  "scripts": {
+    "cap:add": "cap add android",
+    "cap:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  }
+}

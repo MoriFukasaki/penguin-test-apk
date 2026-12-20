@@ -1,0 +1,12 @@
+{
+  "appId": "com.penguinmania.game",
+  "appName": "Penguin Mania",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#07223a"
+  }
+}
